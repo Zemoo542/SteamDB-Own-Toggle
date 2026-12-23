@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "SteamDB Own Toggle",
+  "version": "1.0",
+  "description": "Add a custom owned/unowned toggle to SteamDB.",
+  "permissions": [
+    "storage"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "*://steamdb.info/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "css": [
+        "styles.css"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}

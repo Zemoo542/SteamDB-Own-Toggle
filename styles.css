@@ -1,0 +1,56 @@
+tr.sdb-custom-owned > td:first-child {
+  background-color: #5bb749 !important;
+  color: #111111 !important;
+  border-color: #4ea33e !important;
+}
+
+tr.sdb-custom-unowned > td:first-child {
+  background-color: transparent !important;
+  color: inherit !important;
+}
+
+.sdb-own-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 8px;
+  padding: 2px 7px;
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 1.4;
+  border-radius: 3px;
+  border: 1px solid #3c4858;
+  background: #1b2838;
+  color: #8f98a0;
+  cursor: pointer;
+  vertical-align: middle;
+  user-select: none;
+}
+
+.sdb-own-btn:hover {
+  border-color: #66c0f4;
+  color: #ffffff;
+}
+
+.sdb-own-btn.is-owned {
+  background: #5bb749;
+  border-color: #4ea33e;
+  color: #111111;
+}
+
+.sdb-own-btn.is-owned:hover {
+  filter: brightness(1.08);
+  color: #111111;
+}
+
+.sdb-own-btn.is-unowned {
+  background: #3d1c1c;
+  border-color: #8a3333;
+  color: #e09999;
+}
+
+h1 .sdb-own-btn {
+  font-size: 13px;
+  padding: 3px 10px;
+  margin-left: 10px;
+}

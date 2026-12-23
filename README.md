@@ -36,7 +36,7 @@ Useful for tracking titles you own on other storefronts (GOG, Epic, console, phy
 
 
 
-1\. Click \*\*Code → Download ZIP\*\* on this page and extract the folder (or run `git clone https://github.com`).
+1\. Click \*\*Code → Download ZIP\*\* on this page and extract the folder (or run `git clone https://github.com/Zemoo542/SteamDB-Own-Toggle.git`).
 
 2\. Open Chrome (or Brave, Edge, Vivaldi) and go to `chrome://extensions`.
 
